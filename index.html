@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#14243b">
+<title>THEO — Resume Studio</title>
+<style>
+:root{--navy:#14243b;--blue:#2f5d86;--gold:#c5a46d;--ink:#26364a;--muted:#718096;--line:#e1e7ee;--bg:#f2f5f8;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif}button,input,textarea{font:inherit}
+header{background:var(--navy);color:#fff;padding:15px max(20px,calc((100% - 1240px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px}.logo{font-size:21px;font-weight:900;letter-spacing:2.5px}.logo span{color:var(--gold)}.logo small{display:block;font-size:9px;letter-spacing:3px;color:#b9c7d8;font-weight:500;margin-top:3px}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:0;border-radius:7px;padding:10px 15px;font-weight:750;cursor:pointer}.btn-main{background:var(--gold);color:#17283f}.btn-ghost{background:transparent;border:1px solid #8493a7;color:white}.btn-blue{background:var(--blue);color:white}.container{max-width:1240px;margin:28px auto;padding:0 18px}.intro{margin-bottom:20px}.kicker{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;font-weight:850;color:var(--blue)}h1{margin:7px 0;color:var(--navy);font-size:clamp(26px,4vw,35px);letter-spacing:-1px}.intro p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}.grid{display:grid;grid-template-columns:minmax(290px,390px) minmax(0,1fr);gap:20px;align-items:start}.editor,.preview{background:white;border:1px solid var(--line);border-radius:13px;box-shadow:0 8px 24px #14243b0a}.editor{padding:20px}.editor h2{font-size:16px;color:var(--navy);margin:0 0 4px}.sub{font-size:11px;color:var(--muted);line-height:1.5;margin:0 0 18px}.group{margin:20px 0 12px;display:flex;align-items:center;gap:10px}.group b{font-size:10px;color:var(--blue);letter-spacing:1.6px;text-transform:uppercase;white-space:nowrap}.group:after{content:"";height:1px;background:var(--line);flex:1}.field{margin-bottom:12px}.field label{display:block;font-size:11px;font-weight:800;color:#47566a;margin-bottom:5px}.field input,.field textarea{width:100%;border:1px solid #dce3eb;border-radius:7px;padding:10px;background:#fbfcfe;color:var(--ink);outline:none;font-size:12px}.field input:focus,.field textarea:focus{border-color:#7394b5;box-shadow:0 0 0 3px #2f5d8614}.field textarea{min-height:68px;resize:vertical;line-height:1.5}.row2{display:grid;grid-template-columns:1fr 1fr;gap:9px}.upload{display:flex;align-items:center;gap:10px;background:#f7f9fb;border:1px dashed #cbd5e1;border-radius:8px;padding:10px}.upload input{font-size:10px;min-width:0}.upload small{font-size:10px;color:var(--muted)}.preview{padding:14px;position:sticky;top:12px}.previewbar{display:flex;justify-content:space-between;align-items:center;margin:2px 4px 12px;font-size:10px;color:var(--muted);font-weight:800;letter-spacing:1.2px;text-transform:uppercase}.sheet{max-width:800px;margin:auto;min-height:1000px;background:#fff;box-shadow:0 3px 18px #14243b12;display:grid;grid-template-columns:31% 69%;border:1px solid #edf0f3}.side{background:var(--navy);color:#fff;padding:34px 22px}.avatar{width:116px;height:116px;border-radius:50%;border:4px solid #fff;object-fit:cover;background:#dce5ed;display:block;margin:0 auto 20px}.side-name{font-size:21px;line-height:1.14;font-weight:850;text-transform:uppercase;text-align:center;overflow-wrap:anywhere}.side-role{text-align:center;color:#d4b77f;font-size:10px;line-height:1.5;letter-spacing:1.2px;text-transform:uppercase;margin:9px 0 24px}.side-section{margin:22px 0}.side-section h3{font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:#d7bb87;border-bottom:1px solid #607087;padding-bottom:8px;margin:0 0 11px}.side-section p{font-size:10px;line-height:1.65;color:#e3eaf2;white-space:pre-line;overflow-wrap:anywhere;margin:0}.side-contact p{margin-bottom:8px}.main{padding:38px 34px}.main-header{border-bottom:2px solid var(--gold);padding-bottom:17px;margin-bottom:22px}.main-header .mini{font-size:10px;color:var(--blue);letter-spacing:2px;font-weight:850;text-transform:uppercase}.main-header h2{font-size:29px;line-height:1.1;color:var(--navy);margin:7px 0 0;text-transform:uppercase;overflow-wrap:anywhere}.main-section{margin-bottom:24px}.main-section h3{font-size:11px;letter-spacing:1.7px;text-transform:uppercase;color:var(--navy);margin:0 0 12px;display:flex;align-items:center;gap:9px}.main-section h3:after{content:"";height:1px;background:#dce3eb;flex:1}.main-section p{font-size:11px;color:#4d5c70;line-height:1.7;white-space:pre-line;margin:0;overflow-wrap:anywhere}.item{margin-bottom:16px}.itemtop{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.itemtitle{font-size:12px;font-weight:850;color:#26384f}.date{font-size:10px;color:#738196;white-space:nowrap}.org{font-size:10px;color:var(--blue);font-weight:750;margin:4px 0 6px}.bullets{font-size:10px;line-height:1.65;color:#536176;white-space:pre-line}.skill-list{display:flex;flex-wrap:wrap;gap:7px}.tag{font-size:10px;padding:6px 9px;background:#eef3f7;color:#2d4c6b;border-left:2px solid var(--gold)}.placeholder{color:#a5afbb!important;font-style:italic}.tip{text-align:center;color:#8793a2;font-size:10px;margin:12px 0 2px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.preview{position:static}.sheet{min-height:0}}
+@media(max-width:560px){header{align-items:flex-start;flex-direction:column}.actions{width:100%}.actions button{flex:1}.row2{grid-template-columns:1fr}.sheet{grid-template-columns:34% 66%}.side{padding:23px 13px}.main{padding:25px 17px}.avatar{width:82px;height:82px}.side-name{font-size:16px}.main-header h2{font-size:22px}.date{white-space:normal;text-align:right}}
+@media print{body{background:white}.topbar,header,.intro,.editor,.previewbar,.tip{display:none!important}.container{max-width:none;margin:0;padding:0}.grid{display:block}.preview{border:0;box-shadow:none;padding:0}.sheet{max-width:none;min-height:297mm;box-shadow:none;border:0;grid-template-columns:31% 69%}.side{padding:30px 20px}.main{padding:34px 30px}.main-section,.item{break-inside:avoid}@page{size:A4;margin:0}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="logo">THEO<span>.</span><small>PROFESSIONAL CV STUDIO</small></div>
+ <div class="actions"><button class="btn btn-ghost" onclick="clearAll()">Reset form</button><button class="btn btn-main" onclick="window.print()">Download CV · PDF ↗</button></div>
+</header>
+<main class="container">
+ <div class="intro"><div class="kicker">Professional resume builder</div><h1>Make your first impression count.</h1><p>Lengkapi data lamaran kerja. Desain CV profesional akan terisi otomatis dan dapat disimpan sebagai PDF ukuran A4.</p></div>
+ <div class="grid">
+  <section class="editor">
+   <h2>Build your resume</h2><p class="sub">Isi bagian yang diperlukan. Preview di sebelah kanan akan mengikuti perubahanmu.</p>
+   <div class="group"><b>Profil</b></div>
+   <div class="field"><label>Foto profil (opsional)</label><div class="upload"><input type="file" id="photo" accept="image/*"><small>Gunakan foto formal dengan latar sederhana.</small></div></div>
+   <div class="field"><label>Nama lengkap</label><input id="name" value="Nama Lengkap" placeholder="Nama sesuai identitas"></div>
+   <div class="field"><label>Posisi yang dituju</label><input id="role" value="Marketing & Administration" placeholder="Contoh: Graphic Designer"></div>
+   <div class="field"><label>Email</label><input id="email" placeholder="nama@email.com"></div>
+   <div class="row2"><div class="field"><label>Telepon</label><input id="phone" placeholder="+62 8xx"></div><div class="field"><label>Domisili</label><input id="city" placeholder="Kota, Indonesia"></div></div>
+   <div class="field"><label>LinkedIn / Portfolio</label><input id="link" placeholder="linkedin.com/in/namamu"></div>
+   <div class="group"><b>Ringkasan profil</b></div>
+   <div class="field"><label>Professional summary</label><textarea id="summary" placeholder="Perkenalkan dirimu secara singkat. Soroti pengalaman, kemampuan, dan kontribusi yang relevan dengan pekerjaan yang dituju."></textarea></div>
+   <div class="group"><b>Pengalaman kerja</b></div>
+   <div class="field"><label>Jabatan</label><input id="job" placeholder="Contoh: Staff Administrasi"></div>
+   <div class="field"><label>Perusahaan</label><input id="company" placeholder="Nama perusahaan"></div>
+   <div class="field"><label>Periode</label><input id="period" placeholder="2023 – 2025"></div>
+   <div class="field"><label>Tugas & pencapaian (satu poin per baris)</label><textarea id="work" placeholder="Mengelola dokumen dan arsip perusahaan&#10;Menyusun laporan mingguan&#10;Mendukung koordinasi tim"></textarea></div>
+   <div class="group"><b>Pendidikan</b></div>
+   <div class="field"><label>Sekolah / Universitas</label><input id="school" placeholder="Nama institusi"></div>
+   <div class="row2"><div class="field"><label>Jurusan</label><input id="major" placeholder="Jurusan"></div><div class="field"><label>Tahun</label><input id="year" placeholder="2020 – 2024"></div></div>
+   <div class="group"><b>Keahlian & lainnya</b></div>
+   <div class="field"><label>Skills (pisahkan dengan koma)</label><textarea id="skills" placeholder="Komunikasi, Microsoft Excel, Teamwork"></textarea></div>
+   <div class="field"><label>Bahasa</label><input id="language" placeholder="Indonesia — Fasih; Inggris — Menengah"></div>
+   <div class="field"><label>Sertifikat / pelatihan</label><textarea id="certificate" placeholder="Nama sertifikat, penyelenggara, tahun"></textarea></div>
+  </section>
+  <section class="preview">
+   <div class="previewbar"><span>Live document preview</span><span>A4 · Professional</span></div>
+   <article class="sheet">
+    <aside class="side">
+     <img id="v-photo" class="avatar" alt="Foto profil" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' fill='%23dce5ed'/%3E%3Ccircle cx='60' cy='44' r='22' fill='%2394a6b8'/%3E%3Cpath d='M20 120c4-28 18-42 40-42s36 14 40 42' fill='%2394a6b8'/%3E%3C/svg%3E">
+     <div class="side-name" id="v-side-name">NAMA LENGKAP</div><div class="side-role" id="v-role">MARKETING & ADMINISTRATION</div>
+     <section class="side-section side-contact"><h3>Contact</h3><p id="v-contact">Email akan muncul di sini</p></section>
+     <section class="side-section"><h3>Core Skills</h3><div class="skill-list" id="v-skills"><span class="tag">Your skills</span></div></section>
+     <section class="side-section" id="lang-section"><h3>Languages</h3><p id="v-language"></p></section>
+    </aside>
+    <div class="main">
+     <div class="main-header"><div class="mini">Curriculum Vitae</div><h2 id="v-main-name">Nama Lengkap</h2></div>
+     <section class="main-section" id="summary-section"><h3>Profile</h3><p id="v-summary" class="placeholder">Ringkasan profesional akan tampil di sini.</p></section>
+     <section class="main-section" id="work-section"><h3>Work Experience</h3><div class="item"><div class="itemtop"><span class="itemtitle" id="v-job">Jabatan</span><span class="date" id="v-period"></span></div><div class="org" id="v-company"></div><div class="bullets placeholder" id="v-work">Pengalaman kerja akan tampil di sini.</div></div></section>
+     <section class="main-section" id="edu-section"><h3>Education</h3><div class="item"><div class="itemtop"><span class="itemtitle" id="v-school">Institusi pendidikan</span><span class="date" id="v-year"></span></div><div class="org" id="v-major"></div></div></section>
+     <section class="main-section" id="cert-section"><h3>Certifications & Training</h3><p id="v-certificate"></p></section>
+    </div>
+   </article>
+   <div class="tip">THEO Resume Studio · A clear CV opens new opportunities.</div>
+  </section>
+ </div>
+</main>
+<script>
+const fields=['name','role','email','phone','city','link','summary','job','company','period','work','school','major','year','skills','language','certificate'];
+const get=id=>document.getElementById(id).value.trim();
+function text(id,value,fallback=''){const e=document.getElementById(id);e.textContent=value||fallback;e.classList.toggle('placeholder',!value)}
+function update(){
+ const name=get('name')||'NAMA LENGKAP';
+ text('v-side-name',name);text('v-main-name',name);text('v-role',get('role')||'PROFESSIONAL CANDIDATE');
+ const contact=[get('email'),get('phone'),get('city'),get('link')].filter(Boolean);
+ text('v-contact',contact.join('\n'),'Email · Telepon · Domisili');
+ text('v-summary',get('summary'),'Ringkasan profesional akan tampil di sini.');
+ text('v-job',get('job'),'Jabatan');text('v-period',get('period'));text('v-company',get('company'));text('v-work',get('work'),'Pengalaman kerja akan tampil di sini.');
+ text('v-school',get('school'),'Institusi pendidikan');text('v-year',get('year'));text('v-major',get('major'));
+ text('v-language',get('language'));text('v-certificate',get('certificate'));
+ const skills=get('skills').split(',').map(x=>x.trim()).filter(Boolean),box=document.getElementById('v-skills');
+ box.replaceChildren(...(skills.length?skills:['Your skills']).map(x=>{const s=document.createElement('span');s.className='tag';s.textContent=x;return s}));
+ document.getElementById('lang-section').style.display=get('language')?'':'none';
+ document.getElementById('cert-section').style.display=get('certificate')?'':'none';
+}
+fields.forEach(id=>document.getElementById(id).addEventListener('input',update));
+document.getElementById('photo').addEventListener('change',e=>{const f=e.target.files[0];if(f){const r=new FileReader();r.onload=()=>document.getElementById('v-photo').src=r.result;r.readAsDataURL(f)}});
+function clearAll(){if(confirm('Kosongkan semua data CV?')){fields.forEach(id=>document.getElementById(id).value='');document.getElementById('photo').value='';document.getElementById('v-photo').src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22%3E%3Crect width=%22120%22 height=%22120%22 fill=%22%23dce5ed%22/%3E%3Ccircle cx=%2260%22 cy=%2244%22 r=%2222%22 fill=%22%2394a6b8%22/%3E%3Cpath d=%22M20 120c4-28 18-42 40-42s36 14 40 42%22 fill=%22%2394a6b8%22/%3E%3C/svg%3E';update()}}
+update();
+</script>
+</body>
+</html>
